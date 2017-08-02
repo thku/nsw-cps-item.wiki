@@ -45,7 +45,7 @@ description | none | the text/message body
 approve | none | label of the finish button
 
 ## Part 4: Item Configuration
-Item objects are situated in an array. Each item has the following properties:
+Item objects are situated in an array. Items are proceeded according to the order (from top to down) in the configuration file. Each item has the following properties:
 
 property  |  restrictions  |  description
 ----------|----------------|--------------
