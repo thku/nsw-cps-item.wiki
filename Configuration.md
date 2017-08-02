@@ -54,3 +54,17 @@ variable  |  alphanumeric  |  name of the variable used in formulas
 type  |  *input* or *output* |  the CPS variable type
 attributes  |  object  | attributes of the variable (see below)
 description  |  none  |  a short description of the variable (cover story)
+
+### Item Attributes
+Item attributes describe specific properties of an item:
+
+
+property  |  restrictions  |  description
+----------|----------------|--------------
+default | numeric | the default/start value of the variable
+min | numeric or *null* | if existent: the minimal value of the variable
+max | numeric or *null* | if existent: the maximal value of the variable
+round | integer | for **input** variables: steps in which they are manipulable
+round | integer | for **output** variables: the 10th power of round for rounding
+unit | sign or text | the unit displayed additional to the variable's value (e.g., $)
+formula | only **output** variables | the formula how the variable is calculated
