@@ -68,3 +68,4 @@ round | integer | for **input** variables: steps in which they are manipulable
 round | integer | for **output** variables: the 10th power of round for rounding
 unit | sign or text | the unit displayed additional to the variable's value (e.g., $)
 formula | only **output** variables | the formula how the variable is calculated
+icon | string | optional Semantic UI/Font Awesome icon CSS class
